@@ -1,0 +1,16 @@
+# NinthAnnouncements config
+# Formatting uses MiniMessage: https://docs.advntr.dev/minimessage/format.html
+
+# Seconds between announcements
+interval-seconds: 120
+
+# Pick announcements in random order instead of top to bottom
+random: false
+
+# Added before every announcement
+prefix: "<dark_gray>[<green><bold>FFA</bold></green>]</dark_gray> "
+
+messages:
+  - "<yellow>Welcome to the server! Have fun and play fair."
+  - "<aqua>Try the <gold>Dash Mace</gold> and <gold>Venom Spear</gold> for a big advantage!"
+  - "<red>Cheating is not allowed.</red> <gray>Report it to staff."
